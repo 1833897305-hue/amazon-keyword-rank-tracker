@@ -1,4 +1,4 @@
-# Amazon Keyword Rank Report — 2026-12-12
+# Amazon Keyword Rank Report — 2026-12-13
 
 Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amazon-keyword-rank-tracker) using the [Pangolinfo Scrape API](https://www.pangolinfo.com).
 
@@ -16,6 +16,8 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 
 | checked_at (UTC) | ASIN | keyword | position | organic | page |
 |---|---|---|---|---|---|
+| 2026-12-13T14:06:14+00:00 | B0FJSM9LWL | tissue | — | — | — |
+| 2026-12-13T14:06:14+00:00 | B0FJSM9LWL | hanging | — | — | — |
 | 2026-12-12T15:19:47+00:00 | B0FJSM9LWL | tissue | — | — | — |
 | 2026-12-12T15:19:47+00:00 | B0FJSM9LWL | hanging | — | — | — |
 | 2026-12-11T16:02:19+00:00 | B0FJSM9LWL | tissue | — | — | — |
@@ -214,5 +216,3 @@ Tracked with [amazon-keyword-rank-tracker](https://github.com/pangolinfoapi/amaz
 | 2026-09-04T05:14:12+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
 | 2026-09-03T05:21:31+00:00 | B0DYTF8L2W | wireless earbuds | — | — | — |
 | 2026-09-03T05:21:31+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
-| 2026-09-02T05:15:19+00:00 | B0DYTF8L2W | wireless earbuds | — | — | — |
-| 2026-09-02T05:15:19+00:00 | B0DYTF8L2W | bluetooth earbuds | — | — | — |
